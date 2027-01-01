@@ -1,0 +1,34 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "username": "demo",
+      "clave": "demo1234",
+      "nombre": "Usuario",
+      "apellido": "Demo",
+      "dni": "00000000",
+      "direccion": "Calle Falsa 123"
+    }
+  ],
+  "autores": [{ "id": 1, "nombre": "Autora Ficticia" }],
+  "generos": [{ "id": 1, "nombre": "Aventura" }],
+  "libros": [
+    {
+      "id": 1,
+      "nombre": "El faro inventado",
+      "generoId": "1",
+      "autorId": "1",
+      "numeroPaginas": "120",
+      "estado": "Leyendo"
+    }
+  ],
+  "anotaciones": [
+    {
+      "id": 1,
+      "libroId": 1,
+      "texto": "Nota de ejemplo",
+      "pagina": 10,
+      "fecha": "2026-01-15"
+    }
+  ]
+}
